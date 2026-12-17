@@ -12,13 +12,13 @@ Supply Chain Analytics 1.0 and Digital SCM Technologies 1.3 at THI. STIBET I sch
 
 [BullDeck](https://github.com/andresribla1-art/bulldeck-pwa): local-first personal finance app I use every day. No account, no cloud and no bank credentials. Data stays on the device.
 
-University projects: SYNO business plan, grade 1.7, where I built the 36-month financial model as Financial Chief. TOPSIM Global Business simulation, grade 1.3.
+University projects: [SYNO financial model case](https://github.com/andresribla1-art/syno-financial-model-case), grade 1.7, where I built the 36-month financial model as Financial Chief. TOPSIM Global Business simulation, grade 1.3.
 
 ### Tools and languages
 
 Power BI · Excel · Microsoft 365 · Process documentation · ISO 27001 · ISO/IEC 20000
 
-Spanish native · English professional, Cambridge B2 · German B1 in progress · Portuguese limited
+Spanish native · English professional, Cambridge B2 · German B1 in progress · Portuguese [A COMPLETAR: nivel real, limitado o intermedio]
 
 Open to Working Student roles in Business Operations and data. Based in Ingolstadt, graduating September 2027.
 
