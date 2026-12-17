@@ -1,41 +1,25 @@
-# Felix Andres Rios Blanco
+# Felix Rios
 
-Industrial Engineer  ·  M.A. Global Business @ THI Ingolstadt  ·  Ingolstadt, Bavaria, Germany
+Business Operations and data · M.A. Global Business candidate at THI Ingolstadt · Ingolstadt, Germany
 
-Operations and HR professional with more than 4 years of hands-on experience in recruitment, compliance management, and data-driven reporting across Latin America and Germany. Currently completing an M.A. in Global Business at THI Ingolstadt (GPA 1.8), focused on Business Analysis, Supply Chain, and International Operations.
+Industrial and commercial engineer. At Bafing S.A.C. in Lima I built the HR function from scratch for 150+ people, with Power BI reporting on 8 KPIs and dual ISO 27001 and ISO 20000 certification without nonconformities. I now work in customer operations in Ingolstadt and study Global Business at THI, with a focus on operations and supply chain analytics.
 
----
+Supply Chain Analytics 1.0 and Digital SCM Technologies 1.3 at THI. STIBET I scholarship, THI and DAAD. Entrepreneurship certificate, THI.
 
-### Experience
+### Projects
 
-| | |
-|---|---|
-| 2022 – 2025 | **HR Lead & Talent Acquisition Director**: Bafing S.A.C., Lima · Built and led the company's HR function from scratch. Full recruitment lifecycle, ISO 27001 & 20000 certification lead, Power BI reporting for Board-level decisions across 250+ staff. |
-| 2021 | **Quality & Systems Analyst**: Bafing S.A.C., Lima · Power BI dashboards for 8 departmental KPIs, PMO documentation, dual ISO compliance reporting. |
-| 2020 – 2021 | **HSE Supervisor**: Euroform S.R.L., Lima · 36 workers, 0 accidents. Designed HSE tracking dashboards for training compliance and incident rates. |
-| 2025 – now | **Customer Operations**: CleverFit Ingolstadt / ERZ Fitness GmbH · Bilingual service (DE/EN/ES), membership management via TS Studio, avg. 232 daily visitors. |
+[HR KPI Dashboard](https://github.com/andresribla1-art/hr-kpi-dashboard): the HR and recruiting KPI reporting structure I ran at Bafing, rebuilt with simulated data to protect company information. Live demo included.
 
----
+[BullDeck](https://github.com/andresribla1-art/bulldeck-pwa): local-first personal finance app I use every day. No account, no cloud and no bank credentials. Data stays on the device.
 
-### Education
+University projects: SYNO business plan, grade 1.7, where I built the 36-month financial model as Financial Chief. TOPSIM Global Business simulation, grade 1.3.
 
-| | |
-|---|---|
-| 2025 – present | **M.A. Global Business**: Technische Hochschule Ingolstadt · GPA 1.8 · Business Analysis · Supply Chain · International Operations |
-| 2014 – 2022 | **B.Sc. Industrial & Commercial Engineering**: ESAN University, Lima · 212 ECTS |
+### Tools and languages
 
----
+Power BI · Excel · Microsoft 365 · Process documentation · ISO 27001 · ISO/IEC 20000
 
-### Featured project
+Spanish native · English professional, Cambridge B2 · German B1 in progress · Portuguese limited
 
-[OPERION OS](https://github.com/andresribla1-art/operion-os): AI-powered business process automation system integrating LLM APIs with structured data pipelines. Deployed in a live commercial environment. Stack: Python · Flask · SQLite · GitHub Pages.
-
----
-
-### Tools & skills
-
-Power BI · Excel (advanced) · Microsoft 365 · Python · ISO 27001:2022 · ISO/IEC 20000-1 · Full-cycle recruiting · Process documentation · German · English · Spanish · Portuguese
-
----
+Open to Working Student roles in Business Operations and data. Based in Ingolstadt, graduating September 2027.
 
 [linkedin.com/in/frios05](https://linkedin.com/in/frios05)
