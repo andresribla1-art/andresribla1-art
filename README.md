@@ -8,6 +8,8 @@ Supply Chain Analytics 1.0 and Digital SCM Technologies 1.3 at THI. STIBET I sch
 
 ### Projects
 
+[Supply Chain Analytics Power BI](https://github.com/andresribla1-art/supply-chain-analytics-powerbi-case): complete Power BI dashboard I built at THI, graded 1.0. 9,800 orders and 11.15 million EUR revenue, with financial, marketing and operations pages.
+
 [HR KPI Dashboard](https://github.com/andresribla1-art/hr-kpi-dashboard): the HR and recruiting KPI reporting structure I ran at Bafing, rebuilt with simulated data to protect company information. Live demo included.
 
 [BullDeck](https://github.com/andresribla1-art/bulldeck-pwa): local-first personal finance app I use every day. No account, no cloud and no bank credentials. Data stays on the device.
