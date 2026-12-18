@@ -20,7 +20,7 @@ University projects: [SYNO financial model case](https://github.com/andresribla1
 
 Power BI · Excel · Microsoft 365 · Process documentation · ISO 27001 · ISO/IEC 20000
 
-Spanish native · English professional, Cambridge B2 · German B1 in progress · Portuguese [A COMPLETAR: nivel real, limitado o intermedio]
+Spanish native · English professional, Cambridge B2 · German B1 in progress · Portuguese intermediate
 
 Open to Working Student roles in Business Operations and data. Based in Ingolstadt, graduating September 2027.
 
